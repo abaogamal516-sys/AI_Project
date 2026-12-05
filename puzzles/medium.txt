@@ -1,1 +1,15 @@
-TODO
+# Hashiwokakero puzzle - medium
+# size 11x11, islands 30
+# generated with src.puzzle.generate_puzzle(11, 11, 30, seed=202) - solvable by construction
+# '.' = empty cell, digit = island (number of bridges required)
+. . . . . . . 1 1 3 .
+. . . . . . . . . . .
+. . . . . . . . . . 2
+. . . . 1 . 4 7 . 7 4
+. . . 2 . 4 4 . . . .
+. . . . . . . 3 3 5 3
+. . . . . . 3 3 . . 5
+. 1 . . 2 3 . . 4 . 4
+. . 1 . 2 . 2 . 3 . .
+. . . . . . . . . . .
+. . . . . . 1 . 2 . .

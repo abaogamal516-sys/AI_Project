@@ -1,2 +1,4 @@
-numpy
-matplotlib
+# Only needed for the charts produced by experiments.py (the solvers use the standard library only).
+matplotlib>=3.5
+# The GUI needs tkinter, which ships with the official Python installers
+# (on Linux:  sudo apt install python3-tk).

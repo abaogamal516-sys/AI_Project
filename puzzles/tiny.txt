@@ -1,0 +1,4 @@
+# Tiny example: 3 islands, solution = 2 bridges then 1 bridge
+2 . . 3
+. . . .
+. . . 1
