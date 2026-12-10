@@ -17,10 +17,10 @@ Islands (numbered circles) must be joined by horizontal / vertical bridges so th
 | Member | Role | Files |
 |---|---|---|
 | _Boda_ | Team leader, integration, report | `main.py`, `README.md`, `docs/` |
-| _Essa_ | Puzzle model and constraint checks, dataset | `src/puzzle.py`, `puzzles/` |
+| _mohamed_ | Puzzle model and constraint checks, dataset | `src/puzzle.py`, `puzzles/` |
 | _youssef_ | Backtracking solver | `src/backtracking.py` |
 | _Amr_ | Genetic Algorithm | `src/genetic.py` |
-| _mohamed_ | Memetic Algorithm, experiments | `src/memetic.py`, `experiments.py` |
+| _Essa_ | Memetic Algorithm, experiments | `src/memetic.py`, `experiments.py` |
 | _abdo_ | Graphical interface | `src/ui.py` |
 
 ## How to run
