@@ -1,0 +1,281 @@
+factor,setting,algorithm,run,solved,time,generations,evaluations,best_fitness,final_mean_fitness
+selection,Tournament (k=3),GA,0,1,0.0673,34,2732,0,7.75
+selection,Tournament (k=3),GA,1,0,0.471,250,19580,2,7.775
+selection,Tournament (k=3),GA,2,1,0.0298,15,1250,0,9.675
+selection,Tournament (k=3),GA,3,0,0.4741,250,19580,2,6.55
+selection,Tournament (k=3),GA,4,0,0.5102,250,19580,2,4.85
+selection,Tournament (k=3),GA,5,0,0.4875,250,19580,2,5.825
+selection,Tournament (k=3),GA,6,0,0.4952,250,19580,2,6.138
+selection,Tournament (k=3),GA,7,0,0.4771,250,19580,2,6.037
+selection,Tournament (k=5),GA,0,0,0.4924,250,19580,2,5.638
+selection,Tournament (k=5),GA,1,0,0.5031,250,19580,6,9.812
+selection,Tournament (k=5),GA,2,1,0.0258,12,1016,0,4.775
+selection,Tournament (k=5),GA,3,0,0.5076,250,19580,2,5.8
+selection,Tournament (k=5),GA,4,1,0.1107,55,4370,0,5.9
+selection,Tournament (k=5),GA,5,0,0.4951,250,19580,2,5.65
+selection,Tournament (k=5),GA,6,0,0.4913,250,19580,2,6.463
+selection,Tournament (k=5),GA,7,0,0.4842,250,19580,4,6.987
+selection,Roulette Wheel,GA,0,0,0.5886,250,19580,2,8.787
+selection,Roulette Wheel,GA,1,0,0.6131,250,19580,6,17.438
+selection,Roulette Wheel,GA,2,0,0.6067,250,19580,2,8.713
+selection,Roulette Wheel,GA,3,0,0.5961,250,19580,2,10.025
+selection,Roulette Wheel,GA,4,0,0.6252,250,19580,2,9.463
+selection,Roulette Wheel,GA,5,0,0.605,250,19580,2,10.425
+selection,Roulette Wheel,GA,6,0,0.6,250,19580,4,12.113
+selection,Roulette Wheel,GA,7,0,0.71,250,19580,4,13.125
+selection,Linear Rank,GA,0,0,0.7128,250,19580,4,11.4
+selection,Linear Rank,GA,1,0,0.6497,250,19580,4,12.988
+selection,Linear Rank,GA,2,0,0.8609,250,19580,2,10.463
+selection,Linear Rank,GA,3,0,0.7027,250,19580,2,10.562
+selection,Linear Rank,GA,4,0,0.6742,250,19580,2,10
+selection,Linear Rank,GA,5,0,0.8069,250,19580,2,11.912
+selection,Linear Rank,GA,6,0,0.8049,250,19580,2,10.075
+selection,Linear Rank,GA,7,0,0.7076,250,19580,4,12.675
+crossover,Uniform,GA,0,1,0.0711,34,2732,0,7.75
+crossover,Uniform,GA,1,0,0.5026,250,19580,2,7.775
+crossover,Uniform,GA,2,1,0.0324,15,1250,0,9.675
+crossover,Uniform,GA,3,0,0.5137,250,19580,2,6.55
+crossover,Uniform,GA,4,0,0.5759,250,19580,2,4.85
+crossover,Uniform,GA,5,0,0.5333,250,19580,2,5.825
+crossover,Uniform,GA,6,0,0.5013,250,19580,2,6.138
+crossover,Uniform,GA,7,0,0.4992,250,19580,2,6.037
+crossover,One-Point,GA,0,0,0.5483,250,19580,2,6.1
+crossover,One-Point,GA,1,0,0.5476,250,19580,2,6.35
+crossover,One-Point,GA,2,1,0.0078,3,314,0,18.825
+crossover,One-Point,GA,3,0,0.4969,250,19580,2,6.875
+crossover,One-Point,GA,4,1,0.2217,112,8816,0,6.188
+crossover,One-Point,GA,5,0,0.4782,250,19580,4,9.412
+crossover,One-Point,GA,6,1,0.0406,19,1562,0,6.225
+crossover,One-Point,GA,7,0,0.5125,250,19580,4,8.688
+crossover,Two-Point,GA,0,0,0.5186,250,19580,2,6.013
+crossover,Two-Point,GA,1,0,0.5165,250,19580,2,6.463
+crossover,Two-Point,GA,2,1,0.0384,18,1484,0,7.725
+crossover,Two-Point,GA,3,0,0.5212,250,19580,2,7.662
+crossover,Two-Point,GA,4,0,0.503,250,19580,2,6.775
+crossover,Two-Point,GA,5,0,0.5015,250,19580,2,7.075
+crossover,Two-Point,GA,6,0,0.5234,250,19580,2,6.725
+crossover,Two-Point,GA,7,0,0.5438,250,19580,2,6.8
+mutation_type,Random Reset (1/E),GA,0,1,0.0908,34,2732,0,7.75
+mutation_type,Random Reset (1/E),GA,1,0,0.5896,250,19580,2,7.775
+mutation_type,Random Reset (1/E),GA,2,1,0.0323,15,1250,0,9.675
+mutation_type,Random Reset (1/E),GA,3,0,0.489,250,19580,2,6.55
+mutation_type,Random Reset (1/E),GA,4,0,0.5245,250,19580,2,4.85
+mutation_type,Random Reset (1/E),GA,5,0,0.4971,250,19580,2,5.825
+mutation_type,Random Reset (1/E),GA,6,0,0.5153,250,19580,2,6.138
+mutation_type,Random Reset (1/E),GA,7,0,0.5385,250,19580,2,6.037
+mutation_type,Step +/-1 (1/E),GA,0,0,0.5103,250,19580,2,5.862
+mutation_type,Step +/-1 (1/E),GA,1,0,0.4861,250,19580,6,9.7
+mutation_type,Step +/-1 (1/E),GA,2,0,0.4701,250,19580,2,5.638
+mutation_type,Step +/-1 (1/E),GA,3,0,0.4926,250,19580,2,5.675
+mutation_type,Step +/-1 (1/E),GA,4,1,0.1846,93,7334,0,5.412
+mutation_type,Step +/-1 (1/E),GA,5,0,0.5177,250,19580,2,6.6
+mutation_type,Step +/-1 (1/E),GA,6,0,0.5166,250,19580,2,5.537
+mutation_type,Step +/-1 (1/E),GA,7,0,0.5942,250,19580,2,6.075
+mutation_type,Guided (1/E),GA,0,0,0.7047,250,19580,2,2.9
+mutation_type,Guided (1/E),GA,1,1,0.0555,18,1484,0,6.912
+mutation_type,Guided (1/E),GA,2,1,0.0386,13,1094,0,4.787
+mutation_type,Guided (1/E),GA,3,0,0.6933,250,19580,2,3.625
+mutation_type,Guided (1/E),GA,4,1,0.0549,20,1640,0,3.4
+mutation_type,Guided (1/E),GA,5,0,0.688,250,19580,2,3.15
+mutation_type,Guided (1/E),GA,6,1,0.158,57,4526,0,3.375
+mutation_type,Guided (1/E),GA,7,1,0.0719,25,2030,0,8.238
+mutation_rate,Rate 0.5/E (0.012),GA,0,0,0.475,250,19580,2,3.913
+mutation_rate,Rate 0.5/E (0.012),GA,1,0,0.504,250,19580,4,5.787
+mutation_rate,Rate 0.5/E (0.012),GA,2,0,0.4979,250,19580,2,3.95
+mutation_rate,Rate 0.5/E (0.012),GA,3,0,0.5062,250,19580,6,7.412
+mutation_rate,Rate 0.5/E (0.012),GA,4,0,0.4967,250,19580,2,3.487
+mutation_rate,Rate 0.5/E (0.012),GA,5,0,0.4694,250,19580,2,3.95
+mutation_rate,Rate 0.5/E (0.012),GA,6,0,0.4763,250,19580,2,3.763
+mutation_rate,Rate 0.5/E (0.012),GA,7,0,0.47,250,19580,4,5.862
+mutation_rate,Rate 1/E (0.024),GA,0,1,0.0682,34,2732,0,7.75
+mutation_rate,Rate 1/E (0.024),GA,1,0,0.5065,250,19580,2,7.775
+mutation_rate,Rate 1/E (0.024),GA,2,1,0.0418,15,1250,0,9.675
+mutation_rate,Rate 1/E (0.024),GA,3,0,0.5624,250,19580,2,6.55
+mutation_rate,Rate 1/E (0.024),GA,4,0,0.5333,250,19580,2,4.85
+mutation_rate,Rate 1/E (0.024),GA,5,0,0.5415,250,19580,2,5.825
+mutation_rate,Rate 1/E (0.024),GA,6,0,0.5714,250,19580,2,6.138
+mutation_rate,Rate 1/E (0.024),GA,7,0,0.5807,250,19580,2,6.037
+mutation_rate,Rate 2/E (0.049),GA,0,1,0.3643,158,12404,0,12.713
+mutation_rate,Rate 2/E (0.049),GA,1,0,0.5455,250,19580,4,17.875
+mutation_rate,Rate 2/E (0.049),GA,2,0,0.5747,250,19580,4,16.25
+mutation_rate,Rate 2/E (0.049),GA,3,0,0.5246,250,19580,2,15.637
+mutation_rate,Rate 2/E (0.049),GA,4,1,0.2385,103,8114,0,15.075
+mutation_rate,Rate 2/E (0.049),GA,5,0,0.5463,250,19580,2,16.95
+mutation_rate,Rate 2/E (0.049),GA,6,0,0.5055,250,19580,2,16.438
+mutation_rate,Rate 2/E (0.049),GA,7,0,0.4875,250,19580,4,16.637
+mutation_rate,Rate 4/E (0.098),GA,0,0,0.5563,250,19580,8,34.938
+mutation_rate,Rate 4/E (0.098),GA,1,0,0.5766,250,19580,8,30.3
+mutation_rate,Rate 4/E (0.098),GA,2,0,0.5324,250,19580,4,27.3
+mutation_rate,Rate 4/E (0.098),GA,3,0,0.5344,250,19580,6,31.163
+mutation_rate,Rate 4/E (0.098),GA,4,0,0.5316,250,19580,6,34.188
+mutation_rate,Rate 4/E (0.098),GA,5,0,0.5315,250,19580,4,29.6
+mutation_rate,Rate 4/E (0.098),GA,6,0,0.5428,250,19580,4,28.887
+mutation_rate,Rate 4/E (0.098),GA,7,0,0.5268,250,19580,6,29.062
+pop_size,Pop 20,GA,0,0,0.1211,250,4520,4,6.4
+pop_size,Pop 20,GA,1,0,0.1211,250,4520,2,6.55
+pop_size,Pop 20,GA,2,0,0.1178,250,4520,6,10.4
+pop_size,Pop 20,GA,3,0,0.1175,250,4520,6,10.5
+pop_size,Pop 20,GA,4,0,0.1156,250,4520,6,8.7
+pop_size,Pop 20,GA,5,0,0.1143,250,4520,4,7.15
+pop_size,Pop 20,GA,6,0,0.1189,250,4520,4,7.25
+pop_size,Pop 20,GA,7,0,0.1166,250,4520,4,8.2
+pop_size,Pop 50,GA,0,0,0.2946,250,12050,2,6.74
+pop_size,Pop 50,GA,1,0,0.3001,250,12050,4,7.34
+pop_size,Pop 50,GA,2,0,0.3104,250,12050,4,9.7
+pop_size,Pop 50,GA,3,0,0.3075,250,12050,2,6.82
+pop_size,Pop 50,GA,4,0,0.331,250,12050,2,6.22
+pop_size,Pop 50,GA,5,0,0.3301,250,12050,4,9.1
+pop_size,Pop 50,GA,6,0,0.3075,250,12050,4,8.42
+pop_size,Pop 50,GA,7,0,0.337,250,12050,4,8.74
+pop_size,Pop 100,GA,0,0,0.746,250,24600,4,8.3
+pop_size,Pop 100,GA,1,0,0.6589,250,24600,8,11.97
+pop_size,Pop 100,GA,2,0,0.6324,250,24600,2,6.33
+pop_size,Pop 100,GA,3,1,0.0761,30,3040,0,7.43
+pop_size,Pop 100,GA,4,1,0.1329,53,5294,0,7.81
+pop_size,Pop 100,GA,5,0,0.6185,250,24600,4,9.52
+pop_size,Pop 100,GA,6,0,0.6811,250,24600,2,5.52
+pop_size,Pop 100,GA,7,0,0.6398,250,24600,2,7.63
+pop_size,Pop 200,GA,0,0,1.2297,250,49700,2,6.9
+pop_size,Pop 200,GA,1,0,1.1758,250,49700,2,8.83
+pop_size,Pop 200,GA,2,1,0.2362,50,10100,0,7.165
+pop_size,Pop 200,GA,3,0,1.1665,250,49700,2,7.2
+pop_size,Pop 200,GA,4,1,0.2619,53,10694,0,6.895
+pop_size,Pop 200,GA,5,0,1.1524,250,49700,2,7.355
+pop_size,Pop 200,GA,6,1,0.3509,75,15050,0,7.495
+pop_size,Pop 200,GA,7,0,1.1734,250,49700,2,7.2
+ls_design,Steepest / Lamarckian,MA,0,1,0.5008,3,30968,0,10.275
+ls_design,Steepest / Lamarckian,MA,1,1,0.4649,3,29750,0,9.475
+ls_design,Steepest / Lamarckian,MA,2,1,0.6496,4,40060,0,6.75
+ls_design,Steepest / Lamarckian,MA,3,0,3.4362,100,207148,2,5.45
+ls_design,Steepest / Lamarckian,MA,4,1,0.7682,5,47002,0,7.4
+ls_design,Steepest / Lamarckian,MA,5,1,0.7361,6,45348,0,6.55
+ls_design,Steepest / Lamarckian,MA,6,1,0.3184,1,19850,0,19.325
+ls_design,Steepest / Lamarckian,MA,7,1,0.4126,2,26208,0,9.3
+ls_design,First-Imp / Lamarckian,MA,0,1,0.2296,4,13991,0,9.45
+ls_design,First-Imp / Lamarckian,MA,1,1,0.1623,3,9754,0,12.65
+ls_design,First-Imp / Lamarckian,MA,2,1,0.2701,4,16247,0,7.4
+ls_design,First-Imp / Lamarckian,MA,3,1,2.4253,96,141520,0,4.35
+ls_design,First-Imp / Lamarckian,MA,4,1,0.2969,4,17785,0,7.975
+ls_design,First-Imp / Lamarckian,MA,5,1,0.2116,4,12121,0,9.125
+ls_design,First-Imp / Lamarckian,MA,6,1,0.0193,0,1091,0,59.85
+ls_design,First-Imp / Lamarckian,MA,7,1,0.0966,2,5578,0,16.475
+ls_design,Steepest / Baldwinian,MA,0,1,4.0437,33,245390,0,14.85
+ls_design,Steepest / Baldwinian,MA,1,0,8.1983,34,465374,2,23.975
+ls_design,Steepest / Baldwinian,MA,2,1,1.2453,5,70298,0,18.625
+ls_design,Steepest / Baldwinian,MA,3,1,1.3715,7,73386,0,18
+ls_design,Steepest / Baldwinian,MA,4,1,1.8016,7,95062,0,19.65
+ls_design,Steepest / Baldwinian,MA,5,1,3.7864,18,207488,0,25.775
+ls_design,Steepest / Baldwinian,MA,6,1,0.2757,1,17576,0,31
+ls_design,Steepest / Baldwinian,MA,7,1,0.8035,4,46278,0,24
+ls_design,First-Imp / Baldwinian,MA,0,1,0.539,8,27827,0,17.725
+ls_design,First-Imp / Baldwinian,MA,1,1,0.3413,9,18208,0,22.15
+ls_design,First-Imp / Baldwinian,MA,2,1,0.6755,10,36470,0,19.05
+ls_design,First-Imp / Baldwinian,MA,3,1,0.6888,11,37992,0,17
+ls_design,First-Imp / Baldwinian,MA,4,0,6.202,100,317115,2,14.975
+ls_design,First-Imp / Baldwinian,MA,5,0,6.5299,100,341972,2,17.6
+ls_design,First-Imp / Baldwinian,MA,6,1,0.0249,0,1091,0,59.85
+ls_design,First-Imp / Baldwinian,MA,7,1,1.7516,27,96782,0,12
+ls_rate,LS Rate 0.1,MA,0,0,1.507,100,84862,2,5.675
+ls_rate,LS Rate 0.1,MA,1,1,0.2473,3,15072,0,17.675
+ls_rate,LS Rate 0.1,MA,2,1,0.4874,13,24856,0,5.9
+ls_rate,LS Rate 0.1,MA,3,1,0.2214,5,13068,0,9.65
+ls_rate,LS Rate 0.1,MA,4,1,0.3329,6,19838,0,8.125
+ls_rate,LS Rate 0.1,MA,5,0,1.1519,100,57386,2,5.475
+ls_rate,LS Rate 0.1,MA,6,1,0.1437,4,8400,0,12.325
+ls_rate,LS Rate 0.1,MA,7,1,0.9463,58,53856,0,4.15
+ls_rate,LS Rate 0.3,MA,0,1,0.5062,3,30968,0,10.275
+ls_rate,LS Rate 0.3,MA,1,1,0.6743,3,29750,0,9.475
+ls_rate,LS Rate 0.3,MA,2,1,0.7572,4,40060,0,6.75
+ls_rate,LS Rate 0.3,MA,3,0,3.7011,100,207148,2,5.45
+ls_rate,LS Rate 0.3,MA,4,1,0.7889,5,47002,0,7.4
+ls_rate,LS Rate 0.3,MA,5,1,0.8386,6,45348,0,6.55
+ls_rate,LS Rate 0.3,MA,6,1,0.3593,1,19850,0,19.325
+ls_rate,LS Rate 0.3,MA,7,1,0.4373,2,26208,0,9.3
+ls_rate,LS Rate 0.6,MA,0,1,0.9389,2,53140,0,6.325
+ls_rate,LS Rate 0.6,MA,1,1,0.8425,2,48084,0,6.575
+ls_rate,LS Rate 0.6,MA,2,1,0.9216,2,54794,0,7.6
+ls_rate,LS Rate 0.6,MA,3,1,0.773,2,43886,0,8.625
+ls_rate,LS Rate 0.6,MA,4,1,0.8603,2,47802,0,6.85
+ls_rate,LS Rate 0.6,MA,5,1,1.0729,2,61130,0,7.85
+ls_rate,LS Rate 0.6,MA,6,1,0.9536,3,57314,0,4.825
+ls_rate,LS Rate 0.6,MA,7,1,0.6205,1,38594,0,13.075
+ls_steps,LS Steps 5,MA,0,1,1.977,84,110580,0,4.4
+ls_steps,LS Steps 5,MA,1,1,0.3038,4,18320,0,6.6
+ls_steps,LS Steps 5,MA,2,1,0.5886,7,33668,0,6.2
+ls_steps,LS Steps 5,MA,3,1,0.3405,3,19516,0,11.975
+ls_steps,LS Steps 5,MA,4,1,0.5117,7,28196,0,6.625
+ls_steps,LS Steps 5,MA,5,1,0.7475,8,40120,0,7.9
+ls_steps,LS Steps 5,MA,6,1,0.2051,2,12194,0,20.1
+ls_steps,LS Steps 5,MA,7,1,0.2979,3,16374,0,11.65
+ls_steps,LS Steps 10,MA,0,1,0.5783,3,30968,0,10.275
+ls_steps,LS Steps 10,MA,1,1,0.6024,3,29750,0,9.475
+ls_steps,LS Steps 10,MA,2,1,0.8156,4,40060,0,6.75
+ls_steps,LS Steps 10,MA,3,0,3.7099,100,207148,2,5.45
+ls_steps,LS Steps 10,MA,4,1,0.7833,5,47002,0,7.4
+ls_steps,LS Steps 10,MA,5,1,0.811,6,45348,0,6.55
+ls_steps,LS Steps 10,MA,6,1,0.3336,1,19850,0,19.325
+ls_steps,LS Steps 10,MA,7,1,0.4307,2,26208,0,9.3
+ls_steps,LS Steps 20,MA,0,1,0.8912,5,51632,0,6.95
+ls_steps,LS Steps 20,MA,1,1,0.89,3,47690,0,9.825
+ls_steps,LS Steps 20,MA,2,1,0.7151,2,34790,0,15.55
+ls_steps,LS Steps 20,MA,3,1,0.8432,2,46248,0,9.475
+ls_steps,LS Steps 20,MA,4,1,0.9398,6,52034,0,5.9
+ls_steps,LS Steps 20,MA,5,1,0.9117,6,48680,0,4.8
+ls_steps,LS Steps 20,MA,6,1,0.2598,0,16116,0,53.5
+ls_steps,LS Steps 20,MA,7,1,0.7405,3,44872,0,8.625
+survivors,Generational (Elite 0),GA,0,1,0.3323,167,13440,0,7.237
+survivors,Generational (Elite 0),GA,1,0,0.4995,250,20080,4,9.912
+survivors,Generational (Elite 0),GA,2,1,0.0448,22,1840,0,8.55
+survivors,Generational (Elite 0),GA,3,0,0.5648,250,20080,2,7.987
+survivors,Generational (Elite 0),GA,4,1,0.0528,25,2080,0,8.588
+survivors,Generational (Elite 0),GA,5,0,0.5285,250,20080,4,8.762
+survivors,Generational (Elite 0),GA,6,1,0.3551,156,12560,0,7.463
+survivors,Generational (Elite 0),GA,7,0,0.5409,250,20080,2,8
+survivors,Generational (Elite 2),GA,0,1,0.0695,34,2732,0,7.75
+survivors,Generational (Elite 2),GA,1,0,0.5626,250,19580,2,7.775
+survivors,Generational (Elite 2),GA,2,1,0.0319,15,1250,0,9.675
+survivors,Generational (Elite 2),GA,3,0,0.5851,250,19580,2,6.55
+survivors,Generational (Elite 2),GA,4,0,0.6637,250,19580,2,4.85
+survivors,Generational (Elite 2),GA,5,0,0.503,250,19580,2,5.825
+survivors,Generational (Elite 2),GA,6,0,0.4821,250,19580,2,6.138
+survivors,Generational (Elite 2),GA,7,0,0.5392,250,19580,2,6.037
+survivors,Generational (Elite 5),GA,0,0,0.4969,250,18830,2,6.237
+survivors,Generational (Elite 5),GA,1,0,0.486,250,18830,6,10.238
+survivors,Generational (Elite 5),GA,2,0,0.4904,250,18830,2,5.787
+survivors,Generational (Elite 5),GA,3,0,0.4985,250,18830,4,7.8
+survivors,Generational (Elite 5),GA,4,0,0.5082,250,18830,2,6.7
+survivors,Generational (Elite 5),GA,5,0,0.5108,250,18830,2,6.625
+survivors,Generational (Elite 5),GA,6,0,0.5848,250,18830,2,6.237
+survivors,Generational (Elite 5),GA,7,0,0.5166,250,18830,4,8.463
+survivors,(mu+lambda) Truncation,GA,0,0,0.5225,250,20080,2,2
+survivors,(mu+lambda) Truncation,GA,1,0,0.5182,250,20080,2,2
+survivors,(mu+lambda) Truncation,GA,2,1,0.0318,15,1280,0,3
+survivors,(mu+lambda) Truncation,GA,3,0,0.5144,250,20080,6,6
+survivors,(mu+lambda) Truncation,GA,4,0,0.5373,250,20080,2,2
+survivors,(mu+lambda) Truncation,GA,5,0,0.5026,250,20080,2,2
+survivors,(mu+lambda) Truncation,GA,6,0,0.4978,250,20080,2,2
+survivors,(mu+lambda) Truncation,GA,7,0,0.5138,250,20080,2,2
+init_ratio,Guided Init 0%,GA,0,0,0.5296,250,19580,4,9
+init_ratio,Guided Init 0%,GA,1,0,0.514,250,19580,6,11.2
+init_ratio,Guided Init 0%,GA,2,0,0.4761,250,19580,4,8.825
+init_ratio,Guided Init 0%,GA,3,0,0.4749,250,19580,4,8.075
+init_ratio,Guided Init 0%,GA,4,0,0.4659,250,19580,2,4.487
+init_ratio,Guided Init 0%,GA,5,1,0.0623,31,2498,0,8
+init_ratio,Guided Init 0%,GA,6,0,0.5365,250,19580,4,7.425
+init_ratio,Guided Init 0%,GA,7,0,0.4884,250,19580,2,7.112
+init_ratio,Guided Init 20%,GA,0,1,0.0664,34,2732,0,7.75
+init_ratio,Guided Init 20%,GA,1,0,0.4795,250,19580,2,7.775
+init_ratio,Guided Init 20%,GA,2,1,0.0309,15,1250,0,9.675
+init_ratio,Guided Init 20%,GA,3,0,0.4677,250,19580,2,6.55
+init_ratio,Guided Init 20%,GA,4,0,0.468,250,19580,2,4.85
+init_ratio,Guided Init 20%,GA,5,0,0.4623,250,19580,2,5.825
+init_ratio,Guided Init 20%,GA,6,0,0.481,250,19580,2,6.138
+init_ratio,Guided Init 20%,GA,7,0,0.481,250,19580,2,6.037
+init_ratio,Guided Init 50%,GA,0,0,0.4782,250,19580,2,7.45
+init_ratio,Guided Init 50%,GA,1,1,0.2127,113,8894,0,5.675
+init_ratio,Guided Init 50%,GA,2,1,0.0408,20,1640,0,7.8
+init_ratio,Guided Init 50%,GA,3,1,0.1378,72,5696,0,6.662
+init_ratio,Guided Init 50%,GA,4,0,0.4691,250,19580,2,4.4
+init_ratio,Guided Init 50%,GA,5,0,0.4693,250,19580,4,9.287
+init_ratio,Guided Init 50%,GA,6,0,0.493,250,19580,2,6.05
+init_ratio,Guided Init 50%,GA,7,0,0.476,250,19580,2,7.2

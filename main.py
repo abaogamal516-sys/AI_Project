@@ -1,12 +1,4 @@
-"""
-main.py - entry point of the Hashiwokakero (Bridges) solver.
-
-    python main.py                       open the graphical interface
-    python main.py --solve puzzles/easy.txt --algo ma
-                                         solve a puzzle in the terminal
-
-Algorithms: bt = Backtracking, ga = Genetic Algorithm, ma = Memetic Algorithm.
-"""
+"""Entry point for the Hashiwokakero (Bridges) solver (GUI and CLI modes)."""
 
 import argparse
 import sys
@@ -18,22 +10,31 @@ from src.puzzle import Puzzle
 
 
 def solve_in_terminal(path: str, algo: str, seed, limit: float) -> int:
+    """Load a puzzle file, solve it with the chosen algorithm, and print the result."""
     puzzle = Puzzle.from_file(path)
     print(f"{path}: {puzzle}")
     if algo == "bt":
         sol, stats = solve_backtracking(puzzle, timeout=limit)
-        effort = f"nodes explored: {stats['nodes']}"
+        effort = f"nodes: {stats['nodes']}, backtracks: {stats['backtracks']}"
     elif algo == "ga":
         sol, stats = run_ga(puzzle, seed=seed, time_limit=limit)
-        effort = f"generations: {stats['generations']}, best fitness: {stats['best_fitness']}"
+        effort = (
+            f"generations: {stats['generations']}, "
+            f"evaluations: {stats['evaluations']}, "
+            f"best fitness: {stats['best_fitness']}"
+        )
     else:
         sol, stats = run_ma(puzzle, seed=seed, time_limit=limit)
-        effort = f"generations: {stats['generations']}, best fitness: {stats['best_fitness']}"
+        effort = (
+            f"generations: {stats['generations']}, "
+            f"evaluations: {stats['evaluations']}, "
+            f"best fitness: {stats['best_fitness']}"
+        )
 
     if sol is not None:
         print()
         print(puzzle.render(sol))
-        print("\nLegend: '-' single and '=' double bridge (horizontal); '|' single and ':' double bridge (vertical)")
+        print("\nLegend: '-' single, '=' double (horizontal); '|' single, ':' double (vertical)")
     solved = sol is not None and puzzle.is_solved(sol)
     print(f"\nSolved: {solved}   time: {stats['time']:.3f}s   {effort}")
     return 0 if solved else 1
@@ -52,9 +53,9 @@ def main() -> int:
 
     try:
         from src.ui import run_app
-    except ImportError as exc:                       # tkinter is missing
-        print("The graphical interface needs tkinter:", exc)
-        print("Use the terminal mode instead, e.g.  python main.py --solve puzzles/easy.txt --algo ma")
+    except ImportError as exc:
+        print("The graphical interface requires tkinter:", exc)
+        print("Use terminal mode instead: python main.py --solve puzzles/easy.txt --algo ma")
         return 1
     run_app()
     return 0

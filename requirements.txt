@@ -1,4 +1,5 @@
-# Only needed for the charts produced by experiments.py (the solvers use the standard library only).
+# Solvers and GUI rely on the Python standard library (including tkinter).
+# Extra libraries are used for benchmark charts, diagrams, screenshots, and report compilation.
 matplotlib>=3.5
-# The GUI needs tkinter, which ships with the official Python installers
-# (on Linux:  sudo apt install python3-tk).
+pillow>=9.0
+python-docx>=1.0

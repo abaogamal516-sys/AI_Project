@@ -1,0 +1,13 @@
+# Hashiwokakero puzzle - Simon Tatham's Bridges (10x10)
+# Source: Simon Tatham's Portable Puzzle Collection (Bridges), Game ID: 10x10m2:3c4c2g2b4b4a7b2h4a2a2a2h1b5a6b4j1e4b3j1e5b4
+# https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/bridges.html
+3 . . . 4 . . . 2 .
+. . . . . . 2 . . 4
+. . 4 . 7 . . 2 . .
+. . . . . . 4 . 2 .
+2 . 2 . . . . . . .
+. 1 . . 5 . 6 . . 4
+. . . . . . . . . .
+1 . . . . . 4 . . 3
+. . . . . . . . . .
+1 . . . . . 5 . . 4
